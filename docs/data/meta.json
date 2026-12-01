@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-01T06:04:49.893983+08:00",
+  "generated_at": "2026-12-01T12:39:50.467166+08:00",
   "today": "2026-12-01",
   "repository": "487077-sketch/wool-gathering",
-  "total": 425,
+  "total": 427,
   "by_category": {
     "ai": {
       "total": 66,
@@ -17,8 +17,8 @@
       "ended": 0
     },
     "drive": {
-      "total": 16,
-      "active": 0,
+      "total": 18,
+      "active": 2,
       "upcoming": 0,
       "ended": 16
     },
