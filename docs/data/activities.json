@@ -2504,7 +2504,7 @@
       "IsThereAnyDeal"
     ],
     "discovered_at": "2026-12-01",
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-02",
     "status": "active",
     "progress_pct": 25.0,
     "total_days": 8,
@@ -2548,7 +2548,7 @@
       "itch.io"
     ],
     "discovered_at": "2026-12-01",
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-02",
     "status": "active",
     "progress_pct": 25.0,
     "total_days": 8,
@@ -2570,7 +2570,7 @@
       "itch.io"
     ],
     "discovered_at": "2026-12-01",
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-02",
     "status": "active",
     "progress_pct": 25.0,
     "total_days": 8,
@@ -2592,7 +2592,7 @@
       "itch.io"
     ],
     "discovered_at": "2026-12-01",
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-02",
     "status": "active",
     "progress_pct": 25.0,
     "total_days": 8,
@@ -2614,7 +2614,7 @@
       "itch.io"
     ],
     "discovered_at": "2026-12-01",
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-02",
     "status": "active",
     "progress_pct": 25.0,
     "total_days": 8,
@@ -2636,7 +2636,7 @@
       "itch.io"
     ],
     "discovered_at": "2026-12-01",
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-02",
     "status": "active",
     "progress_pct": 25.0,
     "total_days": 8,
@@ -2658,7 +2658,7 @@
       "itch.io"
     ],
     "discovered_at": "2026-12-01",
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-02",
     "status": "active",
     "progress_pct": 25.0,
     "total_days": 8,
@@ -2680,7 +2680,7 @@
       "itch.io"
     ],
     "discovered_at": "2026-12-01",
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-02",
     "status": "active",
     "progress_pct": 25.0,
     "total_days": 8,
@@ -2702,7 +2702,7 @@
       "itch.io"
     ],
     "discovered_at": "2026-12-01",
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-02",
     "status": "active",
     "progress_pct": 25.0,
     "total_days": 8,
@@ -2724,7 +2724,7 @@
       "itch.io"
     ],
     "discovered_at": "2026-12-01",
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-02",
     "status": "active",
     "progress_pct": 25.0,
     "total_days": 8,
@@ -2746,7 +2746,7 @@
       "itch.io"
     ],
     "discovered_at": "2026-12-01",
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-02",
     "status": "active",
     "progress_pct": 25.0,
     "total_days": 8,
@@ -2768,7 +2768,7 @@
       "itch.io"
     ],
     "discovered_at": "2026-12-01",
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-02",
     "status": "active",
     "progress_pct": 25.0,
     "total_days": 8,
@@ -2812,11 +2812,77 @@
       "itch.io"
     ],
     "discovered_at": "2026-12-01",
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-02",
     "status": "active",
     "progress_pct": 25.0,
     "total_days": 8,
     "days_left": 6
+  },
+  {
+    "id": "epic-game-store-contractor-th-3078887408",
+    "title": "[Epic Game Store] contractor-the-clean-up-part-ii（限免）",
+    "category": "games",
+    "source_url": "https://isthereanydeal.com/game/contractor-the-clean-up-part-ii/info/",
+    "claim_url": "https://isthereanydeal.com/game/contractor-the-clean-up-part-ii/info/",
+    "start_date": "2026-12-02",
+    "end_date": "2026-12-09",
+    "value": "",
+    "requirements": [],
+    "description": "Epic Game Store 100% off 限免: contractor-the-clean-up-part-ii",
+    "tags": [
+      "blog",
+      "IsThereAnyDeal"
+    ],
+    "discovered_at": "2026-12-02",
+    "last_seen": "2026-12-02",
+    "status": "active",
+    "progress_pct": 12.5,
+    "total_days": 8,
+    "days_left": 7
+  },
+  {
+    "id": "itch-io-a-year-of-springs-9941934e59",
+    "title": "[itch.io] A Year Of Springs（限免）",
+    "category": "games",
+    "source_url": "https://npckc.itch.io/a-year-of-springs",
+    "claim_url": "https://npckc.itch.io/a-year-of-springs",
+    "start_date": "2026-12-02",
+    "end_date": "2026-12-09",
+    "value": "",
+    "requirements": [],
+    "description": "itch.io 限时免费: A Year Of Springs",
+    "tags": [
+      "blog",
+      "itch.io"
+    ],
+    "discovered_at": "2026-12-02",
+    "last_seen": "2026-12-02",
+    "status": "active",
+    "progress_pct": 12.5,
+    "total_days": 8,
+    "days_left": 7
+  },
+  {
+    "id": "itch-io-macbat64-c23ed4dd28",
+    "title": "[itch.io] Macbat64（限免）",
+    "category": "games",
+    "source_url": "https://siactro.itch.io/macbat64",
+    "claim_url": "https://siactro.itch.io/macbat64",
+    "start_date": "2026-12-02",
+    "end_date": "2026-12-09",
+    "value": "",
+    "requirements": [],
+    "description": "itch.io 限时免费: Macbat64",
+    "tags": [
+      "blog",
+      "itch.io"
+    ],
+    "discovered_at": "2026-12-02",
+    "last_seen": "2026-12-02",
+    "status": "active",
+    "progress_pct": 12.5,
+    "total_days": 8,
+    "days_left": 7
   },
   {
     "id": "epic-terrascape-f2be507133",
@@ -3546,7 +3612,7 @@
       "itch.io"
     ],
     "discovered_at": "2026-10-19",
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-02",
     "status": "ended",
     "progress_pct": 100,
     "total_days": 8,
@@ -3612,7 +3678,7 @@
       "itch.io"
     ],
     "discovered_at": "2026-10-19",
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-02",
     "status": "ended",
     "progress_pct": 100,
     "total_days": 8,
@@ -3656,7 +3722,7 @@
       "itch.io"
     ],
     "discovered_at": "2026-10-19",
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-02",
     "status": "ended",
     "progress_pct": 100,
     "total_days": 8,
@@ -3700,7 +3766,7 @@
       "itch.io"
     ],
     "discovered_at": "2026-10-19",
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-02",
     "status": "ended",
     "progress_pct": 100,
     "total_days": 8,
@@ -3766,7 +3832,7 @@
       "itch.io"
     ],
     "discovered_at": "2026-10-19",
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-02",
     "status": "ended",
     "progress_pct": 100,
     "total_days": 8,
@@ -4939,7 +5005,7 @@
       "itch.io"
     ],
     "discovered_at": "2026-10-27",
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-02",
     "status": "ended",
     "progress_pct": 100,
     "total_days": 8,
@@ -4961,7 +5027,7 @@
       "itch.io"
     ],
     "discovered_at": "2026-10-27",
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-02",
     "status": "ended",
     "progress_pct": 100,
     "total_days": 8,
@@ -4983,7 +5049,7 @@
       "itch.io"
     ],
     "discovered_at": "2026-10-27",
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-02",
     "status": "ended",
     "progress_pct": 100,
     "total_days": 8,
@@ -5071,7 +5137,7 @@
       "itch.io"
     ],
     "discovered_at": "2026-10-27",
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-02",
     "status": "ended",
     "progress_pct": 100,
     "total_days": 8,
@@ -5115,7 +5181,7 @@
       "itch.io"
     ],
     "discovered_at": "2026-10-27",
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-02",
     "status": "ended",
     "progress_pct": 100,
     "total_days": 8,
@@ -5137,7 +5203,7 @@
       "itch.io"
     ],
     "discovered_at": "2026-10-27",
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-02",
     "status": "ended",
     "progress_pct": 100,
     "total_days": 8,
@@ -5203,7 +5269,7 @@
       "itch.io"
     ],
     "discovered_at": "2026-10-27",
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-02",
     "status": "ended",
     "progress_pct": 100,
     "total_days": 8,
@@ -5247,7 +5313,7 @@
       "itch.io"
     ],
     "discovered_at": "2026-10-27",
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-02",
     "status": "ended",
     "progress_pct": 100,
     "total_days": 8,
@@ -5313,7 +5379,7 @@
       "itch.io"
     ],
     "discovered_at": "2026-10-27",
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-02",
     "status": "ended",
     "progress_pct": 100,
     "total_days": 8,
@@ -5885,7 +5951,7 @@
       "itch.io"
     ],
     "discovered_at": "2026-10-28",
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-02",
     "status": "ended",
     "progress_pct": 100,
     "total_days": 8,
@@ -5929,7 +5995,7 @@
       "itch.io"
     ],
     "discovered_at": "2026-10-28",
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-02",
     "status": "ended",
     "progress_pct": 100,
     "total_days": 8,
@@ -6017,7 +6083,7 @@
       "itch.io"
     ],
     "discovered_at": "2026-10-28",
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-02",
     "status": "ended",
     "progress_pct": 100,
     "total_days": 8,
@@ -6039,7 +6105,7 @@
       "itch.io"
     ],
     "discovered_at": "2026-10-28",
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-02",
     "status": "ended",
     "progress_pct": 100,
     "total_days": 8,
@@ -6061,7 +6127,7 @@
       "itch.io"
     ],
     "discovered_at": "2026-10-28",
-    "last_seen": "2026-10-28",
+    "last_seen": "2026-12-02",
     "status": "ended",
     "progress_pct": 100,
     "total_days": 8,
@@ -6105,7 +6171,7 @@
       "itch.io"
     ],
     "discovered_at": "2026-10-28",
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-02",
     "status": "ended",
     "progress_pct": 100,
     "total_days": 8,
@@ -6594,7 +6660,7 @@
       "itch.io"
     ],
     "discovered_at": "2026-11-01",
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-02",
     "status": "ended",
     "progress_pct": 100,
     "total_days": 8,
@@ -8782,7 +8848,7 @@
       "itch.io"
     ],
     "discovered_at": "2026-11-16",
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-02",
     "status": "ended",
     "progress_pct": 100,
     "total_days": 8,
