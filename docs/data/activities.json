@@ -2313,6 +2313,50 @@
     "days_left": 6
   },
   {
+    "id": "-03d53914a6",
+    "title": "暖冬家宽福利！不限流/不限量/赛博鸡蛋！",
+    "category": "drive",
+    "source_url": "https://www.v2ex.com/t/1262645",
+    "claim_url": "https://www.v2ex.com/t/1262645",
+    "start_date": "2026-12-07",
+    "end_date": "2026-12-14",
+    "value": "",
+    "requirements": [],
+    "description": "来源: V2EX-promotions",
+    "tags": [
+      "blog",
+      "V2EX-promotions"
+    ],
+    "discovered_at": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "status": "active",
+    "progress_pct": 12.5,
+    "total_days": 8,
+    "days_left": 7
+  },
+  {
+    "id": "hyperapi-id-15-6634837077",
+    "title": "[HyperAPI 中转站]这周继续送福利，评论留 ID，领取$15 体验额度",
+    "category": "drive",
+    "source_url": "https://www.v2ex.com/t/1262643",
+    "claim_url": "https://www.v2ex.com/t/1262643",
+    "start_date": "2026-12-07",
+    "end_date": "2026-12-14",
+    "value": "",
+    "requirements": [],
+    "description": "来源: V2EX-promotions",
+    "tags": [
+      "blog",
+      "V2EX-promotions"
+    ],
+    "discovered_at": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "status": "active",
+    "progress_pct": 12.5,
+    "total_days": 8,
+    "days_left": 7
+  },
+  {
     "id": "lv-16-fps-ready-or-not-swat-975ba4eb84",
     "title": "姜熬\n\nLv.16\n硬核战术FPS《严阵以待》限时新史低\n如果你喜欢慢节奏、讲配合的拟真战术射击，那《Ready or Not｜严阵以待》千万别错过。你将作为SWAT小队指挥官，带队攻坚高危现场，清剿",
     "category": "drive",
@@ -2418,7 +2462,29 @@
       "drive"
     ],
     "discovered_at": "2026-12-06T00:00:00.000000+08:00",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-07",
+    "status": "active",
+    "progress_pct": 100,
+    "total_days": null,
+    "days_left": null
+  },
+  {
+    "id": "lv-26-ump-mp5-mp5-mp5-4c20dd1df5",
+    "title": "射鸡的快感\n\nLv.26\n有没有冲锋枪重度爱好者说说新ump怎么样\n白嫖到了原皮。现在图纸聚合物也够直接拉满。mp5被大削之后。我觉得这把枪就是最强冲锋枪。因为没成长皮所以平时捡到mp5 就打mp5。",
+    "category": "drive",
+    "source_url": "https://xiaoheihe.cn/app/bbs/link/198581222",
+    "claim_url": "https://xiaoheihe.cn/app/bbs/link/198581222",
+    "start_date": "2026-12-07",
+    "end_date": null,
+    "value": "",
+    "requirements": [],
+    "description": "小黑盒社区帖子 | drive",
+    "tags": [
+      "小黑盒",
+      "drive"
+    ],
+    "discovered_at": "2026-12-07T00:00:00.000000+08:00",
+    "last_seen": "2026-12-07",
     "status": "active",
     "progress_pct": 100,
     "total_days": null,
