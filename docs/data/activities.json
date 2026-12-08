@@ -17,9 +17,9 @@
     "discovered_at": "2026-11-07",
     "last_seen": "2026-12-08",
     "status": "active",
-    "progress_pct": 82.1,
+    "progress_pct": 84.6,
     "total_days": 39,
-    "days_left": 7
+    "days_left": 6
   },
   {
     "id": "codex-1-8-955473f3ff",
@@ -39,9 +39,9 @@
     "discovered_at": "2026-11-10",
     "last_seen": "2026-12-08",
     "status": "active",
-    "progress_pct": 80.6,
+    "progress_pct": 83.3,
     "total_days": 36,
-    "days_left": 7
+    "days_left": 6
   },
   {
     "id": "codex-ba71f9703f",
@@ -61,9 +61,9 @@
     "discovered_at": "2026-11-10",
     "last_seen": "2026-12-08",
     "status": "active",
-    "progress_pct": 80.6,
+    "progress_pct": 83.3,
     "total_days": 36,
-    "days_left": 7
+    "days_left": 6
   },
   {
     "id": "30-ai-agent-21142da738",
@@ -83,9 +83,9 @@
     "discovered_at": "2026-12-08",
     "last_seen": "2026-12-08",
     "status": "active",
-    "progress_pct": 12.5,
+    "progress_pct": 25.0,
     "total_days": 8,
-    "days_left": 7
+    "days_left": 6
   },
   {
     "id": "racknerd-vps-9dd1f327e1",
@@ -105,9 +105,9 @@
     "discovered_at": "2026-12-08",
     "last_seen": "2026-12-08",
     "status": "active",
-    "progress_pct": 12.5,
+    "progress_pct": 25.0,
     "total_days": 8,
-    "days_left": 7
+    "days_left": 6
   },
   {
     "id": "2026-mac-bundlehunt-44-app-5fb002372d",
@@ -127,9 +127,9 @@
     "discovered_at": "2026-12-08",
     "last_seen": "2026-12-08",
     "status": "active",
-    "progress_pct": 12.5,
+    "progress_pct": 25.0,
     "total_days": 8,
-    "days_left": 7
+    "days_left": 6
   },
   {
     "id": "ai-ai-35-15-c2a3c49cdc",
@@ -149,9 +149,9 @@
     "discovered_at": "2026-12-08",
     "last_seen": "2026-12-08",
     "status": "active",
-    "progress_pct": 12.5,
+    "progress_pct": 25.0,
     "total_days": 8,
-    "days_left": 7
+    "days_left": 6
   },
   {
     "id": "racknerd-2026-15-98-vps-2026-1-7d5d343632",
@@ -171,9 +171,9 @@
     "discovered_at": "2026-12-08",
     "last_seen": "2026-12-08",
     "status": "active",
-    "progress_pct": 12.5,
+    "progress_pct": 25.0,
     "total_days": 8,
-    "days_left": 7
+    "days_left": 6
   },
   {
     "id": "ai-agent-5cecfcac",
@@ -195,9 +195,9 @@
     "discovered_at": "2026-10-19T19:30:00+08:00",
     "last_seen": "2026-10-19",
     "status": "active",
-    "progress_pct": 68.9,
+    "progress_pct": 70.3,
     "total_days": 74,
-    "days_left": 23
+    "days_left": 22
   },
   {
     "id": "ai-agent-190f2c96",
@@ -218,9 +218,9 @@
     "discovered_at": "2026-10-19T19:30:00+08:00",
     "last_seen": "2026-10-19",
     "status": "active",
-    "progress_pct": 68.9,
+    "progress_pct": 70.3,
     "total_days": 74,
-    "days_left": 23
+    "days_left": 22
   },
   {
     "id": "ai-agent-4c4a355f",
@@ -241,9 +241,9 @@
     "discovered_at": "2026-10-19T19:30:00+08:00",
     "last_seen": "2026-10-19",
     "status": "active",
-    "progress_pct": 68.9,
+    "progress_pct": 70.3,
     "total_days": 74,
-    "days_left": 23
+    "days_left": 22
   },
   {
     "id": "ai-agent-cee2957f",
@@ -265,9 +265,9 @@
     "discovered_at": "2026-10-19T19:30:00+08:00",
     "last_seen": "2026-10-19",
     "status": "active",
-    "progress_pct": 68.9,
+    "progress_pct": 70.3,
     "total_days": 74,
-    "days_left": 23
+    "days_left": 22
   },
   {
     "id": "ai-agent-b1a16b4d",
@@ -288,9 +288,9 @@
     "discovered_at": "2026-10-19T19:30:00+08:00",
     "last_seen": "2026-10-19",
     "status": "active",
-    "progress_pct": 68.9,
+    "progress_pct": 70.3,
     "total_days": 74,
-    "days_left": 23
+    "days_left": 22
   },
   {
     "id": "ai-agent-43916e68",
@@ -310,9 +310,9 @@
     "discovered_at": "2026-10-19T19:30:00+08:00",
     "last_seen": "2026-10-19",
     "status": "active",
-    "progress_pct": 68.9,
+    "progress_pct": 70.3,
     "total_days": 74,
-    "days_left": 23
+    "days_left": 22
   },
   {
     "id": "ai-agent-183e2d4d",
@@ -333,9 +333,9 @@
     "discovered_at": "2026-10-19T19:30:00+08:00",
     "last_seen": "2026-10-19",
     "status": "active",
-    "progress_pct": 68.9,
+    "progress_pct": 70.3,
     "total_days": 74,
-    "days_left": 23
+    "days_left": 22
   },
   {
     "id": "ai-agent-bfdfe2d9",
@@ -357,9 +357,9 @@
     "discovered_at": "2026-10-19T19:30:00+08:00",
     "last_seen": "2026-10-19",
     "status": "active",
-    "progress_pct": 68.9,
+    "progress_pct": 70.3,
     "total_days": 74,
-    "days_left": 23
+    "days_left": 22
   },
   {
     "id": "ai-agent-6013aa86",
@@ -381,9 +381,9 @@
     "discovered_at": "2026-10-19T19:30:00+08:00",
     "last_seen": "2026-10-19",
     "status": "active",
-    "progress_pct": 68.9,
+    "progress_pct": 70.3,
     "total_days": 74,
-    "days_left": 23
+    "days_left": 22
   },
   {
     "id": "cloud_21e1f5e207cc",
@@ -403,9 +403,9 @@
     "discovered_at": "2026-10-19T11:37:08.835788+08:00",
     "last_seen": "2026-12-08",
     "status": "active",
-    "progress_pct": 63.0,
+    "progress_pct": 64.2,
     "total_days": 81,
-    "days_left": 30
+    "days_left": 29
   },
   {
     "id": "cloud_b9088095b507",
@@ -425,9 +425,9 @@
     "discovered_at": "2026-10-19T11:37:12.559443+08:00",
     "last_seen": "2026-12-08",
     "status": "active",
-    "progress_pct": 63.0,
+    "progress_pct": 64.2,
     "total_days": 81,
-    "days_left": 30
+    "days_left": 29
   },
   {
     "id": "cloud_e75f23a2006f",
@@ -447,9 +447,9 @@
     "discovered_at": "2026-10-19T13:16:14.748266+08:00",
     "last_seen": "2026-12-08",
     "status": "active",
-    "progress_pct": 63.0,
+    "progress_pct": 64.2,
     "total_days": 81,
-    "days_left": 30
+    "days_left": 29
   },
   {
     "id": "cloud_4d4fd319df26",
@@ -469,9 +469,9 @@
     "discovered_at": "2026-10-19T13:16:15.804000+08:00",
     "last_seen": "2026-12-08",
     "status": "active",
-    "progress_pct": 63.0,
+    "progress_pct": 64.2,
     "total_days": 81,
-    "days_left": 30
+    "days_left": 29
   },
   {
     "id": "cloud_3dfb1407dfbe",
@@ -491,9 +491,9 @@
     "discovered_at": "2026-10-19T13:16:18.485054+08:00",
     "last_seen": "2026-12-08",
     "status": "active",
-    "progress_pct": 63.0,
+    "progress_pct": 64.2,
     "total_days": 81,
-    "days_left": 30
+    "days_left": 29
   },
   {
     "id": "cloud_5cfd79b201c8",
@@ -513,9 +513,9 @@
     "discovered_at": "2026-10-19T13:16:22.768559+08:00",
     "last_seen": "2026-12-08",
     "status": "active",
-    "progress_pct": 63.0,
+    "progress_pct": 64.2,
     "total_days": 81,
-    "days_left": 30
+    "days_left": 29
   },
   {
     "id": "cloud_8ff1ec8d1772",
@@ -535,9 +535,9 @@
     "status": "active",
     "discovered_at": "2026-10-19T16:30:00+08:00",
     "last_seen": "2026-12-08",
-    "progress_pct": 63.0,
+    "progress_pct": 64.2,
     "total_days": 81,
-    "days_left": 30
+    "days_left": 29
   },
   {
     "id": "cloud_a6638bd2c0cc",
@@ -557,9 +557,9 @@
     "discovered_at": "2026-10-19T16:46:02.531627+08:00",
     "last_seen": "2026-12-08",
     "status": "active",
-    "progress_pct": 63.0,
+    "progress_pct": 64.2,
     "total_days": 81,
-    "days_left": 30
+    "days_left": 29
   },
   {
     "id": "cloud_4b7a798bd85e",
@@ -579,9 +579,9 @@
     "discovered_at": "2026-10-19T16:46:04.603884+08:00",
     "last_seen": "2026-12-08",
     "status": "active",
-    "progress_pct": 63.0,
+    "progress_pct": 64.2,
     "total_days": 81,
-    "days_left": 30
+    "days_left": 29
   },
   {
     "id": "cloud_8a5fcce5d067",
@@ -601,9 +601,9 @@
     "discovered_at": "2026-10-19T16:46:06.353735+08:00",
     "last_seen": "2026-12-08",
     "status": "active",
-    "progress_pct": 63.0,
+    "progress_pct": 64.2,
     "total_days": 81,
-    "days_left": 30
+    "days_left": 29
   },
   {
     "id": "cloud_e9c81e3c3f4a",
@@ -623,9 +623,9 @@
     "discovered_at": "2026-10-19T16:46:07.791323+08:00",
     "last_seen": "2026-12-08",
     "status": "active",
-    "progress_pct": 63.0,
+    "progress_pct": 64.2,
     "total_days": 81,
-    "days_left": 30
+    "days_left": 29
   },
   {
     "id": "ai-agent-cefaaa69",
@@ -646,9 +646,9 @@
     "discovered_at": "2026-10-19T19:30:00+08:00",
     "last_seen": "2026-10-19",
     "status": "active",
-    "progress_pct": 11.6,
+    "progress_pct": 11.8,
     "total_days": 439,
-    "days_left": 388
+    "days_left": 387
   },
   {
     "id": "ai-agent-1a83eebb",
@@ -670,9 +670,9 @@
     "discovered_at": "2026-10-19T19:30:00+08:00",
     "last_seen": "2026-10-19",
     "status": "active",
-    "progress_pct": 11.6,
+    "progress_pct": 11.8,
     "total_days": 439,
-    "days_left": 388
+    "days_left": 387
   },
   {
     "id": "ai-agent-e66621c6",
@@ -693,9 +693,9 @@
     "discovered_at": "2026-10-19T19:30:00+08:00",
     "last_seen": "2026-10-19",
     "status": "active",
-    "progress_pct": 11.6,
+    "progress_pct": 11.8,
     "total_days": 439,
-    "days_left": 388
+    "days_left": 387
   },
   {
     "id": "ai-agent-a983e290",
@@ -716,9 +716,9 @@
     "discovered_at": "2026-10-19T19:30:00+08:00",
     "last_seen": "2026-10-19",
     "status": "active",
-    "progress_pct": 11.6,
+    "progress_pct": 11.8,
     "total_days": 439,
-    "days_left": 388
+    "days_left": 387
   },
   {
     "id": "ai-agent-fac0be86",
@@ -739,9 +739,9 @@
     "discovered_at": "2026-10-19T19:30:00+08:00",
     "last_seen": "2026-10-19",
     "status": "active",
-    "progress_pct": 11.6,
+    "progress_pct": 11.8,
     "total_days": 439,
-    "days_left": 388
+    "days_left": 387
   },
   {
     "id": "ai-agent-af3a32c5",
@@ -763,9 +763,9 @@
     "discovered_at": "2026-10-19T19:30:00+08:00",
     "last_seen": "2026-10-19",
     "status": "active",
-    "progress_pct": 11.6,
+    "progress_pct": 11.8,
     "total_days": 439,
-    "days_left": 388
+    "days_left": 387
   },
   {
     "id": "zzzzzzzzzbv-lv-12-deepseek-qq-82106f31ac",
@@ -2242,9 +2242,9 @@
     "discovered_at": "2026-12-02",
     "last_seen": "2026-12-02",
     "status": "active",
-    "progress_pct": 87.5,
+    "progress_pct": 100,
     "total_days": 8,
-    "days_left": 1
+    "days_left": 0
   },
   {
     "id": "ip-bc51c1c038",
@@ -2264,9 +2264,9 @@
     "discovered_at": "2026-12-02",
     "last_seen": "2026-12-02",
     "status": "active",
-    "progress_pct": 87.5,
+    "progress_pct": 100,
     "total_days": 8,
-    "days_left": 1
+    "days_left": 0
   },
   {
     "id": "gptzzz-8-b57a7cc951",
@@ -2286,9 +2286,9 @@
     "discovered_at": "2026-12-02",
     "last_seen": "2026-12-02",
     "status": "active",
-    "progress_pct": 87.5,
+    "progress_pct": 100,
     "total_days": 8,
-    "days_left": 1
+    "days_left": 0
   },
   {
     "id": "aigatego-f3cd719aef",
@@ -2308,9 +2308,9 @@
     "discovered_at": "2026-12-03",
     "last_seen": "2026-12-03",
     "status": "active",
-    "progress_pct": 75.0,
+    "progress_pct": 87.5,
     "total_days": 8,
-    "days_left": 2
+    "days_left": 1
   },
   {
     "id": "1024proxy-cdk-51d9d8fec1",
@@ -2330,9 +2330,9 @@
     "discovered_at": "2026-12-03",
     "last_seen": "2026-12-03",
     "status": "active",
-    "progress_pct": 75.0,
+    "progress_pct": 87.5,
     "total_days": 8,
-    "days_left": 2
+    "days_left": 1
   },
   {
     "id": "claude-code-7-e5d088fba6",
@@ -2352,9 +2352,9 @@
     "discovered_at": "2026-12-03",
     "last_seen": "2026-12-03",
     "status": "active",
-    "progress_pct": 75.0,
+    "progress_pct": 87.5,
     "total_days": 8,
-    "days_left": 2
+    "days_left": 1
   },
   {
     "id": "claude-316942f199",
@@ -2374,9 +2374,9 @@
     "discovered_at": "2026-12-05",
     "last_seen": "2026-12-05",
     "status": "active",
-    "progress_pct": 50.0,
+    "progress_pct": 62.5,
     "total_days": 8,
-    "days_left": 4
+    "days_left": 3
   },
   {
     "id": "ip-ip-dc7358e7f5",
@@ -2396,9 +2396,9 @@
     "discovered_at": "2026-12-05",
     "last_seen": "2026-12-05",
     "status": "active",
-    "progress_pct": 50.0,
+    "progress_pct": 62.5,
     "total_days": 8,
-    "days_left": 4
+    "days_left": 3
   },
   {
     "id": "-077cf18fd2",
@@ -2418,9 +2418,9 @@
     "discovered_at": "2026-12-05",
     "last_seen": "2026-12-05",
     "status": "active",
-    "progress_pct": 50.0,
+    "progress_pct": 62.5,
     "total_days": 8,
-    "days_left": 4
+    "days_left": 3
   },
   {
     "id": "-c9c69ad540",
@@ -2440,9 +2440,9 @@
     "discovered_at": "2026-12-05",
     "last_seen": "2026-12-05",
     "status": "active",
-    "progress_pct": 50.0,
+    "progress_pct": 62.5,
     "total_days": 8,
-    "days_left": 4
+    "days_left": 3
   },
   {
     "id": "muse-ai-10-310-token-300-memai-9f46b230ad",
@@ -2462,9 +2462,9 @@
     "discovered_at": "2026-12-05",
     "last_seen": "2026-12-05",
     "status": "active",
-    "progress_pct": 50.0,
+    "progress_pct": 62.5,
     "total_days": 8,
-    "days_left": 4
+    "days_left": 3
   },
   {
     "id": "natieapi-e277227b5c",
@@ -2484,9 +2484,9 @@
     "discovered_at": "2026-12-06",
     "last_seen": "2026-12-06",
     "status": "active",
-    "progress_pct": 37.5,
+    "progress_pct": 50.0,
     "total_days": 8,
-    "days_left": 5
+    "days_left": 4
   },
   {
     "id": "natieapi-b89ddbc7bf",
@@ -2506,9 +2506,9 @@
     "discovered_at": "2026-12-06",
     "last_seen": "2026-12-06",
     "status": "active",
-    "progress_pct": 37.5,
+    "progress_pct": 50.0,
     "total_days": 8,
-    "days_left": 5
+    "days_left": 4
   },
   {
     "id": "-03d53914a6",
@@ -2528,9 +2528,9 @@
     "discovered_at": "2026-12-07",
     "last_seen": "2026-12-07",
     "status": "active",
-    "progress_pct": 25.0,
+    "progress_pct": 37.5,
     "total_days": 8,
-    "days_left": 6
+    "days_left": 5
   },
   {
     "id": "hyperapi-id-15-6634837077",
@@ -2550,9 +2550,9 @@
     "discovered_at": "2026-12-07",
     "last_seen": "2026-12-07",
     "status": "active",
-    "progress_pct": 25.0,
+    "progress_pct": 37.5,
     "total_days": 8,
-    "days_left": 6
+    "days_left": 5
   },
   {
     "id": "lv-16-fps-ready-or-not-swat-975ba4eb84",
@@ -3057,7 +3057,7 @@
     ],
     "discovered_at": "2026-12-01",
     "last_seen": "2026-12-03",
-    "status": "active",
+    "status": "ended",
     "progress_pct": 100,
     "total_days": 8,
     "days_left": 0
@@ -3079,7 +3079,7 @@
     ],
     "discovered_at": "2026-12-01",
     "last_seen": "2026-12-01",
-    "status": "active",
+    "status": "ended",
     "progress_pct": 100,
     "total_days": 8,
     "days_left": 0
@@ -3101,7 +3101,7 @@
     ],
     "discovered_at": "2026-12-01",
     "last_seen": "2026-12-08",
-    "status": "active",
+    "status": "ended",
     "progress_pct": 100,
     "total_days": 8,
     "days_left": 0
@@ -3123,7 +3123,7 @@
     ],
     "discovered_at": "2026-12-01",
     "last_seen": "2026-12-02",
-    "status": "active",
+    "status": "ended",
     "progress_pct": 100,
     "total_days": 8,
     "days_left": 0
@@ -3145,7 +3145,7 @@
     ],
     "discovered_at": "2026-12-01",
     "last_seen": "2026-12-02",
-    "status": "active",
+    "status": "ended",
     "progress_pct": 100,
     "total_days": 8,
     "days_left": 0
@@ -3167,7 +3167,7 @@
     ],
     "discovered_at": "2026-12-01",
     "last_seen": "2026-12-02",
-    "status": "active",
+    "status": "ended",
     "progress_pct": 100,
     "total_days": 8,
     "days_left": 0
@@ -3189,7 +3189,7 @@
     ],
     "discovered_at": "2026-12-01",
     "last_seen": "2026-12-02",
-    "status": "active",
+    "status": "ended",
     "progress_pct": 100,
     "total_days": 8,
     "days_left": 0
@@ -3211,7 +3211,7 @@
     ],
     "discovered_at": "2026-12-01",
     "last_seen": "2026-12-02",
-    "status": "active",
+    "status": "ended",
     "progress_pct": 100,
     "total_days": 8,
     "days_left": 0
@@ -3233,7 +3233,7 @@
     ],
     "discovered_at": "2026-12-01",
     "last_seen": "2026-12-02",
-    "status": "active",
+    "status": "ended",
     "progress_pct": 100,
     "total_days": 8,
     "days_left": 0
@@ -3255,7 +3255,7 @@
     ],
     "discovered_at": "2026-12-01",
     "last_seen": "2026-12-02",
-    "status": "active",
+    "status": "ended",
     "progress_pct": 100,
     "total_days": 8,
     "days_left": 0
@@ -3277,7 +3277,7 @@
     ],
     "discovered_at": "2026-12-01",
     "last_seen": "2026-12-02",
-    "status": "active",
+    "status": "ended",
     "progress_pct": 100,
     "total_days": 8,
     "days_left": 0
@@ -3299,7 +3299,7 @@
     ],
     "discovered_at": "2026-12-01",
     "last_seen": "2026-12-02",
-    "status": "active",
+    "status": "ended",
     "progress_pct": 100,
     "total_days": 8,
     "days_left": 0
@@ -3321,7 +3321,7 @@
     ],
     "discovered_at": "2026-12-01",
     "last_seen": "2026-12-02",
-    "status": "active",
+    "status": "ended",
     "progress_pct": 100,
     "total_days": 8,
     "days_left": 0
@@ -3343,7 +3343,7 @@
     ],
     "discovered_at": "2026-12-01",
     "last_seen": "2026-12-01",
-    "status": "active",
+    "status": "ended",
     "progress_pct": 100,
     "total_days": 8,
     "days_left": 0
@@ -3365,7 +3365,7 @@
     ],
     "discovered_at": "2026-12-01",
     "last_seen": "2026-12-02",
-    "status": "active",
+    "status": "ended",
     "progress_pct": 100,
     "total_days": 8,
     "days_left": 0
@@ -3388,9 +3388,9 @@
     "discovered_at": "2026-12-02",
     "last_seen": "2026-12-02",
     "status": "active",
-    "progress_pct": 87.5,
+    "progress_pct": 100,
     "total_days": 8,
-    "days_left": 1
+    "days_left": 0
   },
   {
     "id": "itch-io-a-year-of-springs-9941934e59",
@@ -3410,9 +3410,9 @@
     "discovered_at": "2026-12-02",
     "last_seen": "2026-12-02",
     "status": "active",
-    "progress_pct": 87.5,
+    "progress_pct": 100,
     "total_days": 8,
-    "days_left": 1
+    "days_left": 0
   },
   {
     "id": "itch-io-macbat64-c23ed4dd28",
@@ -3432,9 +3432,9 @@
     "discovered_at": "2026-12-02",
     "last_seen": "2026-12-02",
     "status": "active",
-    "progress_pct": 87.5,
+    "progress_pct": 100,
     "total_days": 8,
-    "days_left": 1
+    "days_left": 0
   },
   {
     "id": "itch-io-trench-engr-9876bff8a8",
@@ -3454,9 +3454,9 @@
     "discovered_at": "2026-12-03",
     "last_seen": "2026-12-08",
     "status": "active",
-    "progress_pct": 75.0,
+    "progress_pct": 87.5,
     "total_days": 8,
-    "days_left": 2
+    "days_left": 1
   },
   {
     "id": "itch-io-mesmalie-e975f8b97e",
@@ -3476,9 +3476,9 @@
     "discovered_at": "2026-12-03",
     "last_seen": "2026-12-03",
     "status": "active",
-    "progress_pct": 75.0,
+    "progress_pct": 87.5,
     "total_days": 8,
-    "days_left": 2
+    "days_left": 1
   },
   {
     "id": "itch-io-a-cold-comfort-fc59652e11",
@@ -3498,9 +3498,9 @@
     "discovered_at": "2026-12-03",
     "last_seen": "2026-12-03",
     "status": "active",
-    "progress_pct": 75.0,
+    "progress_pct": 87.5,
     "total_days": 8,
-    "days_left": 2
+    "days_left": 1
   },
   {
     "id": "itch-io-redo-56a042d273",
@@ -3520,9 +3520,9 @@
     "discovered_at": "2026-12-03",
     "last_seen": "2026-12-03",
     "status": "active",
-    "progress_pct": 75.0,
+    "progress_pct": 87.5,
     "total_days": 8,
-    "days_left": 2
+    "days_left": 1
   },
   {
     "id": "itch-io-molokaust-fdd34aeed8",
@@ -3542,9 +3542,9 @@
     "discovered_at": "2026-12-03",
     "last_seen": "2026-12-08",
     "status": "active",
-    "progress_pct": 75.0,
+    "progress_pct": 87.5,
     "total_days": 8,
-    "days_left": 2
+    "days_left": 1
   },
   {
     "id": "itch-io-lonely-christmas-4eb4c3c12b",
@@ -3564,9 +3564,9 @@
     "discovered_at": "2026-12-03",
     "last_seen": "2026-12-08",
     "status": "active",
-    "progress_pct": 75.0,
+    "progress_pct": 87.5,
     "total_days": 8,
-    "days_left": 2
+    "days_left": 1
   },
   {
     "id": "itch-io-full-throttle-remaste-a40009e29d",
@@ -3586,9 +3586,9 @@
     "discovered_at": "2026-12-03",
     "last_seen": "2026-12-03",
     "status": "active",
-    "progress_pct": 75.0,
+    "progress_pct": 87.5,
     "total_days": 8,
-    "days_left": 2
+    "days_left": 1
   },
   {
     "id": "itch-io-froguelike-0b02064239",
@@ -3608,9 +3608,9 @@
     "discovered_at": "2026-12-03",
     "last_seen": "2026-12-03",
     "status": "active",
-    "progress_pct": 75.0,
+    "progress_pct": 87.5,
     "total_days": 8,
-    "days_left": 2
+    "days_left": 1
   },
   {
     "id": "itch-io-night-clerk-a4750df4ac",
@@ -3630,9 +3630,9 @@
     "discovered_at": "2026-12-03",
     "last_seen": "2026-12-08",
     "status": "active",
-    "progress_pct": 75.0,
+    "progress_pct": 87.5,
     "total_days": 8,
-    "days_left": 2
+    "days_left": 1
   },
   {
     "id": "itch-io-to-grant-a-wish-71cd144d8d",
@@ -3652,9 +3652,9 @@
     "discovered_at": "2026-12-03",
     "last_seen": "2026-12-03",
     "status": "active",
-    "progress_pct": 75.0,
+    "progress_pct": 87.5,
     "total_days": 8,
-    "days_left": 2
+    "days_left": 1
   },
   {
     "id": "itch-io-spare-parts-episode-2-d471944cb4",
@@ -3674,9 +3674,9 @@
     "discovered_at": "2026-12-03",
     "last_seen": "2026-12-08",
     "status": "active",
-    "progress_pct": 75.0,
+    "progress_pct": 87.5,
     "total_days": 8,
-    "days_left": 2
+    "days_left": 1
   },
   {
     "id": "itch-io-hit-the-bullseye-575c627c18",
@@ -3696,9 +3696,9 @@
     "discovered_at": "2026-12-03",
     "last_seen": "2026-12-03",
     "status": "active",
-    "progress_pct": 75.0,
+    "progress_pct": 87.5,
     "total_days": 8,
-    "days_left": 2
+    "days_left": 1
   },
   {
     "id": "itch-io-broken-age-a24e919fd2",
@@ -3718,9 +3718,9 @@
     "discovered_at": "2026-12-03",
     "last_seen": "2026-12-03",
     "status": "active",
-    "progress_pct": 75.0,
+    "progress_pct": 87.5,
     "total_days": 8,
-    "days_left": 2
+    "days_left": 1
   },
   {
     "id": "itch-io-dawnfolk-f8bfcd6792",
@@ -3740,9 +3740,9 @@
     "discovered_at": "2026-12-03",
     "last_seen": "2026-12-03",
     "status": "active",
-    "progress_pct": 75.0,
+    "progress_pct": 87.5,
     "total_days": 8,
-    "days_left": 2
+    "days_left": 1
   },
   {
     "id": "itch-io-transportit-154f0133f7",
@@ -3762,9 +3762,9 @@
     "discovered_at": "2026-12-03",
     "last_seen": "2026-12-08",
     "status": "active",
-    "progress_pct": 75.0,
+    "progress_pct": 87.5,
     "total_days": 8,
-    "days_left": 2
+    "days_left": 1
   },
   {
     "id": "itch-io-ddp-ca5c5aeb77",
@@ -3784,9 +3784,9 @@
     "discovered_at": "2026-12-03",
     "last_seen": "2026-12-08",
     "status": "active",
-    "progress_pct": 75.0,
+    "progress_pct": 87.5,
     "total_days": 8,
-    "days_left": 2
+    "days_left": 1
   },
   {
     "id": "itch-io-saltsea-chronicles-a777a30004",
@@ -3806,9 +3806,9 @@
     "discovered_at": "2026-12-03",
     "last_seen": "2026-12-03",
     "status": "active",
-    "progress_pct": 75.0,
+    "progress_pct": 87.5,
     "total_days": 8,
-    "days_left": 2
+    "days_left": 1
   },
   {
     "id": "itch-io-callus-b6784f35d3",
@@ -3828,9 +3828,9 @@
     "discovered_at": "2026-12-03",
     "last_seen": "2026-12-08",
     "status": "active",
-    "progress_pct": 75.0,
+    "progress_pct": 87.5,
     "total_days": 8,
-    "days_left": 2
+    "days_left": 1
   },
   {
     "id": "itch-io-family-secrets-1-empt-db333b3921",
@@ -3850,9 +3850,9 @@
     "discovered_at": "2026-12-03",
     "last_seen": "2026-12-08",
     "status": "active",
-    "progress_pct": 75.0,
+    "progress_pct": 87.5,
     "total_days": 8,
-    "days_left": 2
+    "days_left": 1
   },
   {
     "id": "itch-io-move-the-mountain-wit-abbc72fe62",
@@ -3872,9 +3872,9 @@
     "discovered_at": "2026-12-03",
     "last_seen": "2026-12-03",
     "status": "active",
-    "progress_pct": 75.0,
+    "progress_pct": 87.5,
     "total_days": 8,
-    "days_left": 2
+    "days_left": 1
   },
   {
     "id": "epic-game-store-strange-antiq-63a7541f29",
@@ -3894,9 +3894,9 @@
     "discovered_at": "2026-12-06",
     "last_seen": "2026-12-08",
     "status": "active",
-    "progress_pct": 37.5,
+    "progress_pct": 50.0,
     "total_days": 8,
-    "days_left": 5
+    "days_left": 4
   },
   {
     "id": "steam-edge-of-memories-legacy-095676b9aa",
@@ -3916,9 +3916,9 @@
     "discovered_at": "2026-12-06",
     "last_seen": "2026-12-08",
     "status": "active",
-    "progress_pct": 37.5,
+    "progress_pct": 50.0,
     "total_days": 8,
-    "days_left": 5
+    "days_left": 4
   },
   {
     "id": "steam-world-of-warships-start-922b7c5eb5",
@@ -3938,9 +3938,9 @@
     "discovered_at": "2026-12-06",
     "last_seen": "2026-12-08",
     "status": "active",
-    "progress_pct": 37.5,
+    "progress_pct": 50.0,
     "total_days": 8,
-    "days_left": 5
+    "days_left": 4
   },
   {
     "id": "itch-io-newfound-courage-61e1884a20",
@@ -3960,9 +3960,9 @@
     "discovered_at": "2026-12-06",
     "last_seen": "2026-12-08",
     "status": "active",
-    "progress_pct": 37.5,
+    "progress_pct": 50.0,
     "total_days": 8,
-    "days_left": 5
+    "days_left": 4
   },
   {
     "id": "itch-io-teddy-ebaf683478",
@@ -3982,9 +3982,9 @@
     "discovered_at": "2026-12-06",
     "last_seen": "2026-12-08",
     "status": "active",
-    "progress_pct": 37.5,
+    "progress_pct": 50.0,
     "total_days": 8,
-    "days_left": 5
+    "days_left": 4
   },
   {
     "id": "itch-io-april-24th-8b6bc897c0",
@@ -4004,9 +4004,9 @@
     "discovered_at": "2026-12-06",
     "last_seen": "2026-12-06",
     "status": "active",
-    "progress_pct": 37.5,
+    "progress_pct": 50.0,
     "total_days": 8,
-    "days_left": 5
+    "days_left": 4
   },
   {
     "id": "itch-io-blankrelish2-16d3c07827",
@@ -4026,9 +4026,9 @@
     "discovered_at": "2026-12-06",
     "last_seen": "2026-12-06",
     "status": "active",
-    "progress_pct": 37.5,
+    "progress_pct": 50.0,
     "total_days": 8,
-    "days_left": 5
+    "days_left": 4
   },
   {
     "id": "itch-io-yuhas-nightmares-6fe3ca20f3",
@@ -4048,9 +4048,9 @@
     "discovered_at": "2026-12-06",
     "last_seen": "2026-12-06",
     "status": "active",
-    "progress_pct": 37.5,
+    "progress_pct": 50.0,
     "total_days": 8,
-    "days_left": 5
+    "days_left": 4
   },
   {
     "id": "itch-io-the-last-delivery-4efcb86296",
@@ -4070,9 +4070,9 @@
     "discovered_at": "2026-12-06",
     "last_seen": "2026-12-06",
     "status": "active",
-    "progress_pct": 37.5,
+    "progress_pct": 50.0,
     "total_days": 8,
-    "days_left": 5
+    "days_left": 4
   },
   {
     "id": "itch-io-the-hollowed-patient-0f91af71eb",
@@ -4092,9 +4092,9 @@
     "discovered_at": "2026-12-06",
     "last_seen": "2026-12-08",
     "status": "active",
-    "progress_pct": 37.5,
+    "progress_pct": 50.0,
     "total_days": 8,
-    "days_left": 5
+    "days_left": 4
   },
   {
     "id": "itch-io-phobolis-77cf35fb93",
@@ -4114,9 +4114,9 @@
     "discovered_at": "2026-12-06",
     "last_seen": "2026-12-08",
     "status": "active",
-    "progress_pct": 37.5,
+    "progress_pct": 50.0,
     "total_days": 8,
-    "days_left": 5
+    "days_left": 4
   },
   {
     "id": "itch-io-bunny-hill-horror-c77c681ec8",
@@ -4136,9 +4136,9 @@
     "discovered_at": "2026-12-06",
     "last_seen": "2026-12-06",
     "status": "active",
-    "progress_pct": 37.5,
+    "progress_pct": 50.0,
     "total_days": 8,
-    "days_left": 5
+    "days_left": 4
   },
   {
     "id": "itch-io-b1tmachine-9cb194bec2",
@@ -4158,9 +4158,9 @@
     "discovered_at": "2026-12-06",
     "last_seen": "2026-12-06",
     "status": "active",
-    "progress_pct": 37.5,
+    "progress_pct": 50.0,
     "total_days": 8,
-    "days_left": 5
+    "days_left": 4
   },
   {
     "id": "itch-io-linda-joan-prologue-7e72ce3fae",
@@ -4180,9 +4180,9 @@
     "discovered_at": "2026-12-06",
     "last_seen": "2026-12-06",
     "status": "active",
-    "progress_pct": 37.5,
+    "progress_pct": 50.0,
     "total_days": 8,
-    "days_left": 5
+    "days_left": 4
   },
   {
     "id": "epic-game-store-julai-eeefb9dd90",
@@ -4202,9 +4202,9 @@
     "discovered_at": "2026-12-08",
     "last_seen": "2026-12-08",
     "status": "active",
-    "progress_pct": 12.5,
+    "progress_pct": 25.0,
     "total_days": 8,
-    "days_left": 7
+    "days_left": 6
   },
   {
     "id": "epic-game-store-zi-157f02dfeb",
@@ -4224,9 +4224,9 @@
     "discovered_at": "2026-12-08",
     "last_seen": "2026-12-08",
     "status": "active",
-    "progress_pct": 12.5,
+    "progress_pct": 25.0,
     "total_days": 8,
-    "days_left": 7
+    "days_left": 6
   },
   {
     "id": "itch-io-galaxy-princess-zoran-7ac0cc82c9",
@@ -4246,9 +4246,9 @@
     "discovered_at": "2026-12-08",
     "last_seen": "2026-12-08",
     "status": "active",
-    "progress_pct": 12.5,
+    "progress_pct": 25.0,
     "total_days": 8,
-    "days_left": 7
+    "days_left": 6
   },
   {
     "id": "itch-io-primordium-560ba6b4f5",
@@ -4268,9 +4268,9 @@
     "discovered_at": "2026-12-08",
     "last_seen": "2026-12-08",
     "status": "active",
-    "progress_pct": 12.5,
+    "progress_pct": 25.0,
     "total_days": 8,
-    "days_left": 7
+    "days_left": 6
   },
   {
     "id": "itch-io-requiem-b2dd6f1544",
@@ -4290,9 +4290,9 @@
     "discovered_at": "2026-12-08",
     "last_seen": "2026-12-08",
     "status": "active",
-    "progress_pct": 12.5,
+    "progress_pct": 25.0,
     "total_days": 8,
-    "days_left": 7
+    "days_left": 6
   },
   {
     "id": "itch-io-in-the-kingdom-6eed45b879",
@@ -4312,9 +4312,9 @@
     "discovered_at": "2026-12-08",
     "last_seen": "2026-12-08",
     "status": "active",
-    "progress_pct": 12.5,
+    "progress_pct": 25.0,
     "total_days": 8,
-    "days_left": 7
+    "days_left": 6
   },
   {
     "id": "itch-io-drain-the-lake-with-a-8bda39c151",
@@ -4334,9 +4334,9 @@
     "discovered_at": "2026-12-08",
     "last_seen": "2026-12-08",
     "status": "active",
-    "progress_pct": 12.5,
+    "progress_pct": 25.0,
     "total_days": 8,
-    "days_left": 7
+    "days_left": 6
   },
   {
     "id": "itch-io-a-monsters-expedition-374a943574",
@@ -4356,9 +4356,9 @@
     "discovered_at": "2026-12-08",
     "last_seen": "2026-12-08",
     "status": "active",
-    "progress_pct": 12.5,
+    "progress_pct": 25.0,
     "total_days": 8,
-    "days_left": 7
+    "days_left": 6
   },
   {
     "id": "itch-io-midnight-scenes-the-h-e83f3ead8d",
@@ -4378,9 +4378,9 @@
     "discovered_at": "2026-12-08",
     "last_seen": "2026-12-08",
     "status": "active",
-    "progress_pct": 12.5,
+    "progress_pct": 25.0,
     "total_days": 8,
-    "days_left": 7
+    "days_left": 6
   },
   {
     "id": "itch-io-b3ll-b5233eb21f",
@@ -4400,9 +4400,9 @@
     "discovered_at": "2026-12-08",
     "last_seen": "2026-12-08",
     "status": "active",
-    "progress_pct": 12.5,
+    "progress_pct": 25.0,
     "total_days": 8,
-    "days_left": 7
+    "days_left": 6
   },
   {
     "id": "epic-terrascape-f2be507133",
@@ -4419,9 +4419,9 @@
     "discovered_at": "2026-11-10T15:47:49.976911+08:00",
     "last_seen": "2026-11-10",
     "status": "active",
-    "progress_pct": 58.1,
+    "progress_pct": 61.3,
     "total_days": 31,
-    "days_left": 13
+    "days_left": 12
   },
   {
     "id": "bug-lv-10-steam-steam-steam-10-fde4953f58",
@@ -4664,7 +4664,7 @@
     "status": "upcoming",
     "progress_pct": 0,
     "total_days": 29,
-    "days_left": 30
+    "days_left": 29
   },
   {
     "id": "epic-bad-cheese-f2e34f739e",
