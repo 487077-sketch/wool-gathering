@@ -1,5 +1,157 @@
 [
   {
+    "id": "icloud-85-2tb-123-765d0dd4d2",
+    "title": "刚需必入！苹果 iCloud+ 会员订阅 85 折优惠年卡 (2TB 空间/立省 123 元)",
+    "category": "ai",
+    "source_url": "https://www.iplaysoft.com/p/icloud",
+    "claim_url": "https://www.iplaysoft.com/p/icloud",
+    "start_date": "2026-11-07",
+    "end_date": "2026-12-15",
+    "value": "",
+    "requirements": [],
+    "description": "来源: 异次元软件世界",
+    "tags": [
+      "blog",
+      "异次元软件世界"
+    ],
+    "discovered_at": "2026-11-07",
+    "last_seen": "2026-12-08",
+    "status": "active"
+  },
+  {
+    "id": "codex-1-8-955473f3ff",
+    "title": "福利：复旦「学术版 Codex」客户端上线,下载登录就送1 万积分，还可享会员 8 折",
+    "category": "ai",
+    "source_url": "https://www.appinn.com/wp-content/uploads/2026/11/image9jpg.avif",
+    "claim_url": "https://www.appinn.com/wp-content/uploads/2026/11/image9jpg.avif",
+    "start_date": "2026-11-10",
+    "end_date": "2026-12-15",
+    "value": "",
+    "requirements": [],
+    "description": "来源: 小众软件",
+    "tags": [
+      "blog",
+      "小众软件"
+    ],
+    "discovered_at": "2026-11-10",
+    "last_seen": "2026-12-08",
+    "status": "active"
+  },
+  {
+    "id": "codex-ba71f9703f",
+    "title": "福利｜复旦「学术版 Codex」双十一积分翻倍！",
+    "category": "ai",
+    "source_url": "https://www.appinn.com/qiewenpaper-1111/",
+    "claim_url": "https://www.appinn.com/qiewenpaper-1111/",
+    "start_date": "2026-11-10",
+    "end_date": "2026-12-15",
+    "value": "",
+    "requirements": [],
+    "description": "来源: 小众软件",
+    "tags": [
+      "blog",
+      "小众软件"
+    ],
+    "discovered_at": "2026-11-10",
+    "last_seen": "2026-12-08",
+    "status": "active"
+  },
+  {
+    "id": "30-ai-agent-21142da738",
+    "title": "免费领取：千问办公 30 天 AI Agent 会员羊毛！到期换号还可继续白嫖",
+    "category": "ai",
+    "source_url": "https://www.iplaysoft.com/qwenwork.html",
+    "claim_url": "https://www.iplaysoft.com/qwenwork.html",
+    "start_date": "2026-12-08",
+    "end_date": "2026-12-15",
+    "value": "",
+    "requirements": [],
+    "description": "来源: 异次元软件世界",
+    "tags": [
+      "blog",
+      "异次元软件世界"
+    ],
+    "discovered_at": "2026-12-08",
+    "last_seen": "2026-12-08",
+    "status": "active"
+  },
+  {
+    "id": "racknerd-vps-9dd1f327e1",
+    "title": "RackNerd 性价比 VPS 服务器「黑五特价」促销中！终身续费同价",
+    "category": "ai",
+    "source_url": "https://www.iplaysoft.com/p/racknerd",
+    "claim_url": "https://www.iplaysoft.com/p/racknerd",
+    "start_date": "2026-12-08",
+    "end_date": "2026-12-15",
+    "value": "",
+    "requirements": [],
+    "description": "来源: 异次元软件世界",
+    "tags": [
+      "blog",
+      "异次元软件世界"
+    ],
+    "discovered_at": "2026-12-08",
+    "last_seen": "2026-12-08",
+    "status": "active"
+  },
+  {
+    "id": "2026-mac-bundlehunt-44-app-5fb002372d",
+    "title": "2026 黑五 Mac 软件大促：BundleHunt 44 款 App 全场任选",
+    "category": "ai",
+    "source_url": "https://www.iplaysoft.com/news/6651",
+    "claim_url": "https://www.iplaysoft.com/news/6651",
+    "start_date": "2026-12-08",
+    "end_date": "2026-12-15",
+    "value": "",
+    "requirements": [],
+    "description": "来源: 异次元软件世界",
+    "tags": [
+      "blog",
+      "异次元软件世界"
+    ],
+    "discovered_at": "2026-12-08",
+    "last_seen": "2026-12-08",
+    "status": "active"
+  },
+  {
+    "id": "ai-ai-35-15-c2a3c49cdc",
+    "title": "椒图AI – 发现一个 AI 生图宝藏网站，新用户直接白嫖35张，每天再送 15 张",
+    "category": "ai",
+    "source_url": "https://www.appinn.com/jiaotuai-61258/",
+    "claim_url": "https://www.appinn.com/jiaotuai-61258/",
+    "start_date": "2026-12-08",
+    "end_date": "2026-12-15",
+    "value": "",
+    "requirements": [],
+    "description": "来源: 小众软件",
+    "tags": [
+      "blog",
+      "小众软件"
+    ],
+    "discovered_at": "2026-12-08",
+    "last_seen": "2026-12-08",
+    "status": "active"
+  },
+  {
+    "id": "racknerd-2026-15-98-vps-2026-1-7d5d343632",
+    "title": "RackNerd 2026 黑五特价 15.98 刀/年，高性价比（廉价）VPS 提供商，支持支付宝、银联卡[2026.11.22]",
+    "category": "ai",
+    "source_url": "https://www.appinn.com/racknerd-cheap-vps-latest-deals/",
+    "claim_url": "https://www.appinn.com/racknerd-cheap-vps-latest-deals/",
+    "start_date": "2026-12-08",
+    "end_date": "2026-12-15",
+    "value": "",
+    "requirements": [],
+    "description": "来源: 小众软件",
+    "tags": [
+      "blog",
+      "小众软件"
+    ],
+    "discovered_at": "2026-12-08",
+    "last_seen": "2026-12-08",
+    "status": "active"
+  },
+  {
     "id": "ai-agent-5cecfcac",
     "title": "阿里百炼·通义千问新用户免费额度",
     "category": "ai",
@@ -1145,25 +1297,6 @@
     "status": "ended"
   },
   {
-    "id": "icloud-85-2tb-123-765d0dd4d2",
-    "title": "刚需必入！苹果 iCloud+ 会员订阅 85 折优惠年卡 (2TB 空间/立省 123 元)",
-    "category": "ai",
-    "source_url": "https://www.iplaysoft.com/p/icloud",
-    "claim_url": "https://www.iplaysoft.com/p/icloud",
-    "start_date": "2026-11-07",
-    "end_date": "2026-11-14",
-    "value": "",
-    "requirements": [],
-    "description": "来源: 异次元软件世界",
-    "tags": [
-      "blog",
-      "异次元软件世界"
-    ],
-    "discovered_at": "2026-11-07",
-    "last_seen": "2026-11-07",
-    "status": "ended"
-  },
-  {
     "id": "codex-1-8-79edcabe5f",
     "title": "福利：复旦「学术版 Codex」客户端上线,下载登录就送1 万积分，还可享会员 8 折",
     "category": "ai",
@@ -1293,44 +1426,6 @@
       "异次元软件世界"
     ],
     "discovered_at": "2026-10-30",
-    "last_seen": "2026-11-10",
-    "status": "ended"
-  },
-  {
-    "id": "codex-1-8-955473f3ff",
-    "title": "福利：复旦「学术版 Codex」客户端上线,下载登录就送1 万积分，还可享会员 8 折",
-    "category": "ai",
-    "source_url": "https://www.appinn.com/wp-content/uploads/2026/11/image9jpg.avif",
-    "claim_url": "https://www.appinn.com/wp-content/uploads/2026/11/image9jpg.avif",
-    "start_date": "2026-11-10",
-    "end_date": "2026-11-17",
-    "value": "",
-    "requirements": [],
-    "description": "来源: 小众软件",
-    "tags": [
-      "blog",
-      "小众软件"
-    ],
-    "discovered_at": "2026-11-10",
-    "last_seen": "2026-11-10",
-    "status": "ended"
-  },
-  {
-    "id": "codex-ba71f9703f",
-    "title": "福利｜复旦「学术版 Codex」双十一积分翻倍！",
-    "category": "ai",
-    "source_url": "https://www.appinn.com/qiewenpaper-1111/",
-    "claim_url": "https://www.appinn.com/qiewenpaper-1111/",
-    "start_date": "2026-11-10",
-    "end_date": "2026-11-17",
-    "value": "",
-    "requirements": [],
-    "description": "来源: 小众软件",
-    "tags": [
-      "blog",
-      "小众软件"
-    ],
-    "discovered_at": "2026-11-10",
     "last_seen": "2026-11-10",
     "status": "ended"
   }

@@ -129,7 +129,7 @@
       "小众软件"
     ],
     "discovered_at": "2026-10-19",
-    "last_seen": "2026-11-10",
+    "last_seen": "2026-12-08",
     "status": "active"
   },
   {
@@ -425,6 +425,82 @@
     ],
     "discovered_at": "2026-11-07",
     "last_seen": "2026-11-07",
+    "status": "active"
+  },
+  {
+    "id": "crossdesk-uu-4k-ai-a0c2038297",
+    "title": "CrossDesk 开源免费远程控制软件！UU 平替 (局域网直连/4K低延迟/自托管/AI)",
+    "category": "open-source",
+    "source_url": "https://www.iplaysoft.com/crossdesk.html",
+    "claim_url": "https://www.iplaysoft.com/crossdesk.html",
+    "start_date": "2026-12-08",
+    "end_date": null,
+    "value": "",
+    "requirements": [],
+    "description": "来源: 异次元软件世界",
+    "tags": [
+      "blog",
+      "异次元软件世界"
+    ],
+    "discovered_at": "2026-12-08",
+    "last_seen": "2026-12-08",
+    "status": "active"
+  },
+  {
+    "id": "pve-9-3-proxmox-ve-30ada6007d",
+    "title": "PVE 9.3 (Proxmox VE) 虚拟机系统 - 开源免费！同时安装运行多个不同操作系统",
+    "category": "open-source",
+    "source_url": "https://www.iplaysoft.com/pve.html",
+    "claim_url": "https://www.iplaysoft.com/pve.html",
+    "start_date": "2026-12-08",
+    "end_date": null,
+    "value": "",
+    "requirements": [],
+    "description": "来源: 异次元软件世界",
+    "tags": [
+      "blog",
+      "异次元软件世界"
+    ],
+    "discovered_at": "2026-12-08",
+    "last_seen": "2026-12-08",
+    "status": "active"
+  },
+  {
+    "id": "idm-5-mdm-bt-mac-40edf21109",
+    "title": "比 IDM 快 5 倍的平替？免费开源下载器 MDM (支持 BT 磁力/视频嗅探/跨平台Mac)",
+    "category": "open-source",
+    "source_url": "https://www.iplaysoft.com/mdm.html",
+    "claim_url": "https://www.iplaysoft.com/mdm.html",
+    "start_date": "2026-12-08",
+    "end_date": null,
+    "value": "",
+    "requirements": [],
+    "description": "来源: 异次元软件世界",
+    "tags": [
+      "blog",
+      "异次元软件世界"
+    ],
+    "discovered_at": "2026-12-08",
+    "last_seen": "2026-12-08",
+    "status": "active"
+  },
+  {
+    "id": "b-up-72772b5b37",
+    "title": "B 站出手？两款自动跳 UP 主恰饭广告的开源插件删库关停",
+    "category": "open-source",
+    "source_url": "https://www.appinn.com/bilibili-sponsorblock-bilijump-ai-shutdown/",
+    "claim_url": "https://www.appinn.com/bilibili-sponsorblock-bilijump-ai-shutdown/",
+    "start_date": "2026-12-08",
+    "end_date": null,
+    "value": "",
+    "requirements": [],
+    "description": "来源: 小众软件",
+    "tags": [
+      "blog",
+      "小众软件"
+    ],
+    "discovered_at": "2026-12-08",
+    "last_seen": "2026-12-08",
     "status": "active"
   }
 ]
