@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-08T01:34:35.965556+08:00",
+  "generated_at": "2026-12-08T19:00:27.281958+08:00",
   "today": "2026-12-08",
   "repository": "487077-sketch/wool-gathering",
-  "total": 503,
+  "total": 523,
   "by_category": {
     "ai": {
-      "total": 66,
-      "active": 48,
+      "total": 71,
+      "active": 56,
       "upcoming": 0,
-      "ended": 18
+      "ended": 15
     },
     "open-source": {
-      "total": 22,
-      "active": 22,
+      "total": 26,
+      "active": 26,
       "upcoming": 0,
       "ended": 0
     },
@@ -23,8 +23,8 @@
       "ended": 16
     },
     "games": {
-      "total": 347,
-      "active": 62,
+      "total": 358,
+      "active": 73,
       "upcoming": 1,
       "ended": 284
     },
